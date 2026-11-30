@@ -1,0 +1,836 @@
+
+/* =========================================================
+   GREENNEST — ADMIN PANEL STYLESHEET
+========================================================= */
+
+:root {
+    --paper: #F4EFE6;
+    --paper-dark: #EAE2D3;
+    --charcoal: #1E221D;
+    --moss: #2D4A36;
+    --terracotta: #C86D51;
+    --cream: #FBF8F1;
+    --muted: #77786E;
+    --line: rgba(30, 34, 29, 0.2);
+
+    --serif: "Cormorant Garamond", Georgia, serif;
+    --sans: "Plus Jakarta Sans", sans-serif;
+    --mono: "Space Mono", monospace;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: var(--paper);
+    color: var(--charcoal);
+    font-family: var(--sans);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+.eyebrow,
+.mono-label {
+    display: block;
+    color: var(--terracotta);
+    font-family: var(--mono);
+    font-size: 9px;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+}
+
+
+/* ================= HEADER ================= */
+
+.admin-header {
+    min-height: 78px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 6vw;
+    border-bottom: 1px solid var(--line);
+}
+
+.admin-logo {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-family: var(--serif);
+    font-size: 29px;
+    font-weight: 600;
+    letter-spacing: -1px;
+}
+
+.admin-logo-mark {
+    color: var(--moss);
+    font-size: 25px;
+}
+
+.admin-logo > span:last-of-type {
+    color: var(--terracotta);
+}
+
+.admin-logo small {
+    margin-left: 9px;
+    padding-left: 12px;
+    border-left: 1px solid var(--line);
+    color: var(--muted);
+    font-family: var(--mono);
+    font-size: 8px;
+    font-weight: 400;
+    letter-spacing: 1px;
+}
+
+.back-to-site {
+    font-size: 10px;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+.back-to-site:hover {
+    color: var(--terracotta);
+}
+
+
+/* ================= MAIN ================= */
+
+.admin-main {
+    width: 100%;
+    max-width: 1500px;
+    flex: 1;
+    margin: 0 auto;
+    padding: 65px 6vw 90px;
+}
+
+
+/* ================= LOGIN ================= */
+
+.login-section {
+    min-height: 560px;
+    display: grid;
+    grid-template-columns: 1fr 0.8fr;
+    align-items: center;
+    gap: 10vw;
+}
+
+.login-intro {
+    max-width: 530px;
+}
+
+.login-intro h1 {
+    margin: 20px 0;
+    font-family: var(--serif);
+    font-size: clamp(75px, 9vw, 112px);
+    font-weight: 500;
+    line-height: 0.85;
+    letter-spacing: -4px;
+}
+
+.login-intro h1 em {
+    color: var(--moss);
+    font-weight: 400;
+}
+
+.login-intro > p {
+    max-width: 370px;
+    margin-top: 25px;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.admin-decoration {
+    max-width: 400px;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 70px;
+    padding-top: 14px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-family: var(--mono);
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.login-box {
+    padding: 38px;
+    background: var(--paper-dark);
+    border: 1px solid var(--line);
+}
+
+.login-box h2 {
+    margin: 10px 0 3px;
+    font-family: var(--serif);
+    font-size: 42px;
+    font-weight: 500;
+}
+
+.login-box > p {
+    margin-bottom: 28px;
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.admin-form-group {
+    margin-bottom: 20px;
+}
+
+.admin-form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-family: var(--mono);
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.admin-form-group input {
+    width: 100%;
+    min-height: 49px;
+    padding: 0 13px;
+    border: 1px solid var(--line);
+    background: var(--cream);
+    color: var(--charcoal);
+    border-radius: 0;
+    outline: none;
+}
+
+.admin-form-group input:focus {
+    border-color: var(--moss);
+}
+
+.admin-btn {
+    min-height: 46px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 20px;
+    border: 1px solid var(--moss);
+    background: var(--moss);
+    color: white;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    transition: 0.25s ease;
+}
+
+.admin-btn:hover {
+    background: transparent;
+    color: var(--moss);
+}
+
+#adminLoginForm > .admin-btn {
+    width: 100%;
+    margin-top: 5px;
+}
+
+.admin-message {
+    min-height: 20px;
+    margin-top: 12px;
+    color: var(--terracotta);
+    font-size: 10px;
+}
+
+.demo-credentials {
+    margin-top: 23px;
+    padding-top: 19px;
+    border-top: 1px solid var(--line);
+}
+
+.demo-credentials .mono-label {
+    margin-bottom: 13px;
+    color: var(--muted);
+    font-size: 8px;
+}
+
+.demo-credentials > div {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin: 8px 0;
+    font-size: 10px;
+}
+
+.demo-credentials > div span {
+    color: var(--muted);
+    font-family: var(--mono);
+    font-size: 9px;
+}
+
+.demo-credentials strong {
+    font-family: var(--mono);
+    font-size: 10px;
+    font-weight: 400;
+}
+
+.demo-credentials > p {
+    margin-top: 13px;
+    color: var(--muted);
+    font-size: 9px;
+}
+
+
+/* ================= DASHBOARD HEADING ================= */
+
+.dashboard-section {
+    width: 100%;
+}
+
+.dashboard-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 30px;
+    margin-bottom: 45px;
+}
+
+.dashboard-heading h1 {
+    margin: 12px 0;
+    font-family: var(--serif);
+    font-size: clamp(54px, 6vw, 78px);
+    font-weight: 500;
+    line-height: 0.95;
+    letter-spacing: -2px;
+}
+
+.dashboard-heading h1 em {
+    color: var(--moss);
+    font-weight: 400;
+}
+
+.dashboard-heading p {
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.dashboard-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.secondary-btn {
+    background: transparent;
+    color: var(--moss);
+}
+
+.secondary-btn:hover {
+    background: var(--moss);
+    color: white;
+}
+
+.logout-btn {
+    background: var(--terracotta);
+    border-color: var(--terracotta);
+}
+
+.logout-btn:hover {
+    background: transparent;
+    color: var(--terracotta);
+}
+
+
+/* ================= STATISTICS ================= */
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin-bottom: 55px;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+}
+
+.stat-item {
+    min-height: 150px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 22px;
+    border-right: 1px solid var(--line);
+}
+
+.stat-item:first-child {
+    padding-left: 0;
+}
+
+.stat-item:last-child {
+    border-right: 0;
+}
+
+.stat-item .mono-label {
+    color: var(--muted);
+    font-size: 8px;
+}
+
+.stat-item strong {
+    margin: 8px 0 0;
+    color: var(--moss);
+    font-family: var(--serif);
+    font-size: 48px;
+    font-weight: 500;
+    line-height: 1;
+}
+
+.stat-item > span:last-child {
+    margin-top: 7px;
+    color: var(--muted);
+    font-size: 10px;
+}
+
+
+/* ================= ORDERS PANEL ================= */
+
+.orders-panel {
+    border: 1px solid var(--line);
+    background: var(--cream);
+}
+
+.orders-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 25px;
+    border-bottom: 1px solid var(--line);
+}
+
+.orders-heading h2 {
+    margin-top: 5px;
+    font-family: var(--serif);
+    font-size: 34px;
+    font-weight: 500;
+}
+
+.order-count {
+    padding: 7px 11px;
+    background: var(--paper-dark);
+    color: var(--muted);
+    font-family: var(--mono);
+    font-size: 9px;
+    letter-spacing: 0.5px;
+}
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.orders-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.orders-table th {
+    padding: 15px 14px;
+    background: var(--paper-dark);
+    color: var(--muted);
+    font-family: var(--mono);
+    font-size: 8px;
+    font-weight: 400;
+    letter-spacing: 0.7px;
+}
+
+.orders-table td {
+    padding: 17px 14px;
+    border-bottom: 1px solid var(--line);
+    font-size: 10px;
+    vertical-align: middle;
+}
+
+.orders-table tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+.orders-table tbody tr:hover {
+    background: rgba(234, 226, 211, 0.4);
+}
+
+.order-id {
+    color: var(--moss);
+    font-family: var(--mono);
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.order-items {
+    max-width: 230px;
+    white-space: normal;
+    color: var(--muted);
+    line-height: 1.7;
+}
+
+.order-price {
+    font-family: var(--mono);
+    font-size: 10px;
+}
+
+.order-date {
+    color: var(--muted);
+    font-size: 9px;
+}
+
+.order-status {
+    display: inline-block;
+    padding: 5px 8px;
+    font-family: var(--mono);
+    font-size: 8px;
+    letter-spacing: 0.3px;
+    text-transform: uppercase;
+}
+
+.status-packaging {
+    background: #F2E3C8;
+    color: #896329;
+}
+
+.status-shipping {
+    background: #DCE6DC;
+    color: var(--moss);
+}
+
+.status-delivered {
+    background: #D6E5D3;
+    color: #315B35;
+}
+
+.delete-order {
+    padding: 6px 9px;
+    border: 1px solid rgba(200, 109, 81, 0.5);
+    background: transparent;
+    color: var(--terracotta);
+    font-size: 9px;
+    font-weight: 600;
+}
+
+.delete-order:hover {
+    background: var(--terracotta);
+    color: white;
+}
+
+.table-message {
+    padding: 40px !important;
+    color: var(--muted);
+    text-align: center;
+    white-space: normal;
+}
+
+.dashboard-message {
+    min-height: 30px;
+    padding: 0 25px;
+    color: var(--moss);
+    font-size: 10px;
+}
+
+
+/* ================= DATABASE NOTE ================= */
+
+.database-note {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    margin-top: 35px;
+    padding: 25px;
+    background: var(--paper-dark);
+}
+
+.database-note h3 {
+    margin: 5px 0;
+    font-family: var(--serif);
+    font-size: 25px;
+    font-weight: 500;
+}
+
+.database-note p {
+    max-width: 550px;
+    color: var(--muted);
+    font-size: 10px;
+}
+
+.database-status {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--moss);
+    font-family: var(--mono);
+    font-size: 8px;
+    white-space: nowrap;
+}
+
+.database-status span {
+    width: 7px;
+    height: 7px;
+    background: var(--moss);
+    border-radius: 50%;
+}
+
+
+/* ================= DELETE MODAL ================= */
+
+.admin-modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 300;
+    display: grid;
+    place-items: center;
+    padding: 20px;
+    background: rgba(20, 25, 20, 0.6);
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.25s ease;
+}
+
+.admin-modal-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.admin-modal {
+    width: min(450px, 100%);
+    padding: 35px;
+    background: var(--paper);
+    transform: translateY(12px);
+    transition: 0.25s ease;
+}
+
+.admin-modal-overlay.active .admin-modal {
+    transform: translateY(0);
+}
+
+.admin-modal h2 {
+    margin: 15px 0;
+    font-family: var(--serif);
+    font-size: 43px;
+    font-weight: 500;
+    line-height: 1;
+}
+
+.admin-modal h2 em {
+    color: var(--terracotta);
+}
+
+.admin-modal > p {
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.delete-order-number {
+    display: block;
+    margin: 20px 0;
+    padding: 13px;
+    background: var(--paper-dark);
+    color: var(--moss);
+    font-family: var(--mono);
+    font-size: 12px;
+}
+
+.admin-modal .delete-warning {
+    color: var(--terracotta);
+    font-weight: 600;
+}
+
+.delete-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.delete-actions button {
+    flex: 1;
+}
+
+.danger-btn {
+    background: var(--terracotta);
+    border-color: var(--terracotta);
+}
+
+.danger-btn:hover {
+    background: transparent;
+    color: var(--terracotta);
+}
+
+
+/* ================= FOOTER ================= */
+
+.admin-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 22px 6vw;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-family: var(--mono);
+    font-size: 8px;
+    letter-spacing: 0.7px;
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 950px) {
+    .login-section {
+        gap: 45px;
+    }
+
+    .login-box {
+        padding: 28px;
+    }
+
+    .dashboard-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .stat-item:nth-child(2) {
+        border-right: 0;
+    }
+
+    .stat-item:nth-child(-n+2) {
+        border-bottom: 1px solid var(--line);
+    }
+
+    .stat-item:first-child {
+        padding-left: 22px;
+    }
+}
+
+@media (max-width: 650px) {
+    .admin-header {
+        min-height: 68px;
+        padding: 0 20px;
+    }
+
+    .admin-logo {
+        font-size: 24px;
+    }
+
+    .admin-logo small {
+        font-size: 7px;
+        margin-left: 3px;
+        padding-left: 7px;
+    }
+
+    .back-to-site {
+        font-size: 9px;
+    }
+
+    .admin-main {
+        padding: 45px 20px 65px;
+    }
+
+    .login-section {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .login-intro h1 {
+        font-size: 78px;
+    }
+
+    .admin-decoration {
+        margin-top: 35px;
+    }
+
+    .login-box {
+        padding: 25px 20px;
+    }
+
+    .dashboard-heading h1 {
+        font-size: 55px;
+    }
+
+    .dashboard-actions {
+        width: 100%;
+    }
+
+    .dashboard-actions button {
+        flex: 1;
+    }
+
+    .stats-grid {
+        margin-bottom: 35px;
+    }
+
+    .stat-item {
+        min-height: 125px;
+        padding: 17px;
+    }
+
+    .stat-item:first-child {
+        padding-left: 17px;
+    }
+
+    .stat-item strong {
+        font-size: 40px;
+    }
+
+    .orders-heading {
+        padding: 20px;
+    }
+
+    .database-note {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .admin-modal {
+        padding: 28px 20px;
+    }
+
+    .delete-actions {
+        flex-direction: column;
+    }
+
+    .admin-footer {
+        flex-direction: column;
+        padding: 20px;
+        font-size: 7px;
+    }
+}
+
+@media (max-width: 360px) {
+    .admin-logo small {
+        display: none;
+    }
+
+    .dashboard-actions {
+        flex-direction: column;
+    }
+
+    .dashboard-actions button {
+        width: 100%;
+    }
+
+    .stat-item strong {
+        font-size: 34px;
+    }
+}
