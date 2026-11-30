@@ -20,3 +20,8 @@ GreenNest is a full-stack organic plant nursery website prototype designed to ma
 
 GreenNest was developed as an academic web development project to demonstrate frontend design, interactive JavaScript functionality, backend integration, database management, and basic administrative operations.
 
+**Developers:**
+- Aman Jasil
+- Pawani Khattri
+- Vidya Kumari
+
