@@ -1,0 +1,291 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GreenNest | Admin Panel</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/admin.css') }}">
+    <script src="{{ url_for('static', filename='js/admin.js') }}" defer></script>
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header class="admin-header">
+    <a href="/" class="admin-logo">
+        <span class="admin-logo-mark">✳</span>
+        GreenNest<span>.</span>
+        <small>ADMINISTRATION</small>
+    </a>
+
+    <a href="/" class="back-to-site">← Back to Website</a>
+</header>
+
+
+<main class="admin-main">
+
+    <!-- ================= LOGIN SECTION ================= -->
+
+    <section class="login-section" id="loginSection">
+
+        <div class="login-intro">
+            <span class="eyebrow">GREENNEST / RESTRICTED ACCESS</span>
+            <h1>Welcome<br><em>Back.</em></h1>
+            <p>
+                Manage your nursery orders, monitor their progress
+                and keep everything growing smoothly.
+            </p>
+
+            <div class="admin-decoration">
+                <span>INTERNAL SYSTEM</span>
+                <span>EST. 2026</span>
+            </div>
+        </div>
+
+        <div class="login-box">
+
+            <span class="eyebrow">ADMIN PORTAL / 001</span>
+            <h2>Sign In</h2>
+            <p>Enter your administrator credentials to continue.</p>
+
+            <form id="adminLoginForm">
+
+                <div class="admin-form-group">
+                    <label for="adminUsername">USERNAME</label>
+                    <input
+                        type="text"
+                        id="adminUsername"
+                        name="username"
+                        placeholder="Enter username"
+                        autocomplete="username"
+                        required>
+                </div>
+
+                <div class="admin-form-group">
+                    <label for="adminPassword">PASSWORD</label>
+                    <input
+                        type="password"
+                        id="adminPassword"
+                        name="password"
+                        placeholder="Enter password"
+                        autocomplete="current-password"
+                        required>
+                </div>
+
+                <button type="submit" class="admin-btn" id="loginButton">
+                    Access Dashboard ↗
+                </button>
+
+                <p class="admin-message" id="loginMessage" role="alert"></p>
+
+            </form>
+
+            <!-- DEMONSTRATION CREDENTIALS -->
+
+            <div class="demo-credentials">
+                <span class="mono-label">PROTOTYPE LOGIN CREDENTIALS</span>
+
+                <div>
+                    <span>USERNAME</span>
+                    <strong id="demoUsername">admin</strong>
+                </div>
+
+                <div>
+                    <span>PASSWORD</span>
+                    <strong id="demoPassword">greennest123</strong>
+                </div>
+
+                <p>These credentials are for demonstration purposes only.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= DASHBOARD ================= -->
+
+    <section class="dashboard-section" id="dashboardSection" hidden>
+
+        <div class="dashboard-heading">
+
+            <div>
+                <span class="eyebrow">GREENNEST / CONTROL CENTRE</span>
+                <h1>Order <em>Management.</em></h1>
+                <p>View and manage all customer orders stored in the database.</p>
+            </div>
+
+            <div class="dashboard-actions">
+                <button class="admin-btn secondary-btn" id="refreshOrders">
+                    ↻ Refresh Orders
+                </button>
+
+                <button class="admin-btn logout-btn" id="logoutButton">
+                    Log Out ↗
+                </button>
+            </div>
+
+        </div>
+
+
+        <!-- ORDER STATISTICS -->
+
+        <div class="stats-grid">
+
+            <article class="stat-item">
+                <span class="mono-label">TOTAL ORDERS</span>
+                <strong id="totalOrders">0</strong>
+                <span>All registered orders</span>
+            </article>
+
+            <article class="stat-item">
+                <span class="mono-label">PACKAGING</span>
+                <strong id="packagingOrders">0</strong>
+                <span>Preparing at greenhouse</span>
+            </article>
+
+            <article class="stat-item">
+                <span class="mono-label">SHIPPING</span>
+                <strong id="shippingOrders">0</strong>
+                <span>Currently in transit</span>
+            </article>
+
+            <article class="stat-item">
+                <span class="mono-label">DELIVERED</span>
+                <strong id="deliveredOrders">0</strong>
+                <span>Successfully delivered</span>
+            </article>
+
+        </div>
+
+
+        <!-- ORDERS TABLE -->
+
+        <div class="orders-panel">
+
+            <div class="orders-heading">
+                <div>
+                    <span class="eyebrow">DATABASE / ORDERS</span>
+                    <h2>All Orders</h2>
+                </div>
+
+                <span class="order-count" id="displayedOrderCount">
+                    0 RECORDS
+                </span>
+            </div>
+
+            <div class="table-wrapper">
+
+                <table class="orders-table">
+
+                    <thead>
+                        <tr>
+                            <th>ORDER NUMBER</th>
+                            <th>ITEMS & QUANTITIES</th>
+                            <th>SUBTOTAL</th>
+                            <th>DISCOUNT</th>
+                            <th>FINAL PRICE</th>
+                            <th>ORDER DATE</th>
+                            <th>STATUS</th>
+                            <th>ACTION</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="ordersTableBody">
+
+                        <tr>
+                            <td colspan="8" class="table-message">
+                                Log in to view orders.
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <p class="dashboard-message" id="dashboardMessage" role="status" aria-live="polite"></p>
+
+        </div>
+
+
+        <!-- DATABASE INFORMATION -->
+
+        <div class="database-note">
+            <div>
+                <span class="mono-label">SYSTEM INFORMATION</span>
+                <h3>GreenNest Order Database</h3>
+                <p>
+                    All orders are stored in the local SQLite database.
+                    Their tracking statuses update automatically based
+                    on the original checkout timestamp.
+                </p>
+            </div>
+
+            <span class="database-status">
+                <span></span> DATABASE CONNECTED
+            </span>
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- ================= DELETE CONFIRMATION MODAL ================= -->
+
+<div class="admin-modal-overlay" id="deleteModal" aria-hidden="true">
+
+    <div class="admin-modal">
+
+        <span class="eyebrow">DATABASE / DELETE RECORD</span>
+
+        <h2>Delete This <em>Order?</em></h2>
+
+        <p>
+            Are you sure you want to permanently remove this order
+            from the database?
+        </p>
+
+        <strong class="delete-order-number" id="deleteOrderNumber">
+            GN-2026-0000
+        </strong>
+
+        <p class="delete-warning">
+            This action cannot be undone.
+        </p>
+
+        <div class="delete-actions">
+
+            <button class="admin-btn secondary-btn" id="cancelDelete">
+                Cancel
+            </button>
+
+            <button class="admin-btn danger-btn" id="confirmDelete">
+                Delete Permanently
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="admin-footer">
+    <span>© 2026 GREENNEST ORGANIC NURSERY</span>
+    <span>ADMINISTRATION PORTAL · PROTOTYPE</span>
+</footer>
+
+</body>
+</html>

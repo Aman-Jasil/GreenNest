@@ -1,0 +1,979 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="GreenNest - Organic plants, sustainable gardening and botanical care.">
+    <title>GreenNest | Organic Plant Nursery</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="static/css/style.css">
+</head>
+
+<body>
+
+<!-- ================= NAVIGATION ================= -->
+
+<header class="site-header">
+    <nav class="navbar container">
+
+        <a href="#home" class="logo">
+            <svg viewBox="0 0 40 40" width="34" height="34" fill="none" aria-hidden="true">
+                <path d="M20 34V17" stroke="currentColor" stroke-width="2"/>
+                <path d="M20 22C5 22 4 10 5 5C18 5 23 12 20 22Z" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M20 17C20 6 29 3 35 4C35 16 28 22 20 22" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M20 16L10 10M20 16L30 9" stroke="currentColor" stroke-width="1.3"/>
+            </svg>
+            <span>GreenNest<span class="logo-period">.</span></span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+
+        <div class="nav-links" id="navLinks">
+            <a href="#plants">Plants</a>
+            <a href="#bundles">Bundle Builder</a>
+            <a href="#care">Care Guide</a>
+            <a href="#recommender">Recommender</a>
+            <a href="#workshops">Workshops</a>
+            <a href="#tracking">Track Order</a>
+        </div>
+
+        <div class="nav-actions">
+            <button class="cart-button" id="openCart">
+                Cart (<span id="cartCount">0</span>)
+            </button>
+            <a href="/admin" class="admin-link">Admin ↗</a>
+        </div>
+
+    </nav>
+</header>
+
+
+<main>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero container" id="home">
+
+    <div class="hero-content">
+        <span class="eyebrow">
+            <span class="status-dot"></span>
+            100% ORGANIC · PEAT-FREE · GREEN
+        </span>
+
+        <h1>Bring Nature<br>Into Your <em>Home.</em></h1>
+
+        <p>
+            Thoughtfully grown plants, organic soil and everything
+            you need to create your own little green sanctuary.
+        </p>
+
+        <div class="hero-actions">
+            <a href="#plants" class="btn btn-primary">Explore Plants ↗</a>
+            <a href="#recommender" class="btn btn-outline">Find My Plant</a>
+        </div>
+
+        <div class="hero-footer">
+            <span>GROWN WITH CARE</span>
+            <span>EST. 2026</span>
+        </div>
+    </div>
+
+    <div class="hero-visual">
+        <div class="specimen-frame">
+
+            <div class="specimen-top">
+                <span>BOTANICAL COLLECTION</span>
+                <span>NO. 001</span>
+            </div>
+
+            <div class="hero-illustration">
+                <svg viewBox="0 0 400 430" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Botanical plant illustration">
+
+                    <path d="M200 360V170" stroke="#2D4A36" stroke-width="4"/>
+
+                    <path d="M200 260C119 260 108 177 117 105C184 111 222 176 200 260Z"
+                          fill="#55734E" stroke="#1E221D" stroke-width="2"/>
+
+                    <path d="M200 220C200 128 248 64 307 54C329 135 282 211 200 220Z"
+                          fill="#78926B" stroke="#1E221D" stroke-width="2"/>
+
+                    <path d="M199 298C131 286 89 237 74 188C140 176 192 224 199 298Z"
+                          fill="#2D4A36" stroke="#1E221D" stroke-width="2"/>
+
+                    <path d="M201 291C260 237 320 244 348 274C310 330 252 335 201 291Z"
+                          fill="#66855B" stroke="#1E221D" stroke-width="2"/>
+
+                    <path d="M200 210L150 135M200 190L278 91M199 277L104 210M205 289L312 276"
+                          stroke="#D9E0CE" stroke-width="2"/>
+
+                    <path d="M157 350L243 350L229 414H171L157 350Z"
+                          fill="#C86D51" stroke="#1E221D" stroke-width="2"/>
+
+                    <path d="M150 350H250" stroke="#1E221D" stroke-width="4"/>
+                    <path d="M172 368H228" stroke="#E8B09B" stroke-width="2"/>
+
+                    <path d="M42 390H358" stroke="#1E221D" stroke-width="1" opacity=".4"/>
+                    <path d="M42 65V390M358 65V390" stroke="#1E221D" stroke-width=".7" opacity=".25"/>
+
+                </svg>
+            </div>
+
+            <div class="specimen-bottom">
+                <div>
+                    <span class="mono-label">FIG. 01</span>
+                    <h3>Monstera Deliciosa</h3>
+                    <span class="specimen-latin">Monstera deliciosa</span>
+                </div>
+                <span class="specimen-stamp">GREENNEST<br>ARCHIVE</span>
+            </div>
+
+        </div>
+    </div>
+
+</section>
+
+
+<!-- ================= MARQUEE ================= -->
+
+<div class="marquee-strip">
+    <div class="marquee-content">
+        ORGANIC GROWING ✳ CONSCIOUS LIVING ✳ NATURAL BEAUTY ✳
+        ORGANIC GROWING ✳ CONSCIOUS LIVING ✳ NATURAL BEAUTY ✳
+    </div>
+</div>
+
+
+<!-- ================= FEATURED PLANTS ================= -->
+
+<section class="section container" id="plants">
+
+    <div class="section-heading">
+        <div>
+            <span class="eyebrow">01 / THE COLLECTION</span>
+            <h2>Plants for <em>Every Space.</em></h2>
+        </div>
+
+        <p>
+            Carefully selected companions, grown organically
+            and ready to make themselves at home.
+        </p>
+    </div>
+
+    <div class="plant-grid">
+
+        <article class="plant-item">
+            <div class="plant-image plant-snake">
+                <span class="plant-number">SPECIMEN 001</span>
+                <svg viewBox="0 0 220 220" aria-hidden="true">
+                    <path d="M105 165C70 115 78 42 95 20C126 66 127 126 105 165Z" fill="#55734E" stroke="#1E221D" stroke-width="2"/>
+                    <path d="M116 165C105 99 128 35 150 17C159 82 143 137 116 165Z" fill="#78926B" stroke="#1E221D" stroke-width="2"/>
+                    <path d="M92 166C52 121 43 69 56 44C94 85 106 127 92 166Z" fill="#2D4A36" stroke="#1E221D" stroke-width="2"/>
+                    <path d="M70 169H151L140 211H82L70 169Z" fill="#C86D51" stroke="#1E221D" stroke-width="2"/>
+                </svg>
+            </div>
+            <div class="plant-details">
+                <div class="plant-meta"><span>01 / EASY CARE</span><span>LOW LIGHT</span></div>
+                <h3>Snake Plant</h3>
+                <p class="latin-name">Dracaena trifasciata</p>
+                <p>Resilient, sculptural and perfect for beginners.</p>
+                <div class="plant-buy">
+                    <span class="price">₹299</span>
+                    <button class="add-to-cart"
+                        data-id="snake-plant"
+                        data-name="Snake Plant"
+                        data-price="299">Add to Cart +</button>
+                </div>
+            </div>
+        </article>
+
+
+        <article class="plant-item">
+            <div class="plant-image plant-money">
+                <span class="plant-number">SPECIMEN 002</span>
+                <svg viewBox="0 0 220 220" aria-hidden="true">
+                    <path d="M110 169V63M110 111L72 75M110 127L151 83" stroke="#2D4A36" stroke-width="4"/>
+                    <path d="M110 95C69 89 63 51 76 31C109 36 126 67 110 95Z" fill="#78926B" stroke="#1E221D" stroke-width="2"/>
+                    <path d="M110 128C67 128 53 94 60 75C99 79 120 102 110 128Z" fill="#55734E" stroke="#1E221D" stroke-width="2"/>
+                    <path d="M110 120C107 81 140 56 160 64C160 100 137 125 110 120Z" fill="#2D4A36" stroke="#1E221D" stroke-width="2"/>
+                    <path d="M110 158C140 130 167 144 171 162C151 184 127 181 110 158Z" fill="#78926B" stroke="#1E221D" stroke-width="2"/>
+                    <path d="M75 170H145L136 211H84L75 170Z" fill="#C86D51" stroke="#1E221D" stroke-width="2"/>
+                </svg>
+            </div>
+            <div class="plant-details">
+                <div class="plant-meta"><span>02 / EASY CARE</span><span>INDIRECT LIGHT</span></div>
+                <h3>Money Plant</h3>
+                <p class="latin-name">Epipremnum aureum</p>
+                <p>A trailing favourite for shelves and hanging pots.</p>
+                <div class="plant-buy">
+                    <span class="price">₹199</span>
+                    <button class="add-to-cart"
+                        data-id="money-plant"
+                        data-name="Money Plant"
+                        data-price="199">Add to Cart +</button>
+                </div>
+            </div>
+        </article>
+
+
+        <article class="plant-item">
+            <div class="plant-image plant-aloe">
+                <span class="plant-number">SPECIMEN 003</span>
+                <svg viewBox="0 0 220 220" aria-hidden="true">
+                    <path d="M110 168C64 130 64 83 79 47C105 80 113 125 110 168Z" fill="#78926B" stroke="#1E221D" stroke-width="2"/>
+                    <path d="M110 168C92 103 107 49 121 28C140 88 132 131 110 168Z" fill="#55734E" stroke="#1E221D" stroke-width="2"/>
+                    <path d="M110 168C118 99 155 71 174 67C169 121 141 151 110 168Z" fill="#2D4A36" stroke="#1E221D" stroke-width="2"/>
+                    <path d="M110 168C48 151 36 108 44 82C84 99 107 130 110 168Z" fill="#66855B" stroke="#1E221D" stroke-width="2"/>
+                    <path d="M72 171H148L138 211H82L72 171Z" fill="#C86D51" stroke="#1E221D" stroke-width="2"/>
+                </svg>
+            </div>
+            <div class="plant-details">
+                <div class="plant-meta"><span>03 / EASY CARE</span><span>BRIGHT LIGHT</span></div>
+                <h3>Aloe Vera</h3>
+                <p class="latin-name">Aloe barbadensis miller</p>
+                <p>A useful succulent that loves a sunny corner.</p>
+                <div class="plant-buy">
+                    <span class="price">₹249</span>
+                    <button class="add-to-cart"
+                        data-id="aloe-vera"
+                        data-name="Aloe Vera"
+                        data-price="249">Add to Cart +</button>
+                </div>
+            </div>
+        </article>
+
+
+        <article class="plant-item">
+            <div class="plant-image plant-monstera">
+                <span class="plant-number">SPECIMEN 004</span>
+                <svg viewBox="0 0 220 220" aria-hidden="true">
+                    <path d="M110 164C65 144 52 95 79 48C90 66 102 67 111 50C128 72 147 63 159 54C170 111 148 148 110 164Z" fill="#55734E" stroke="#1E221D" stroke-width="2"/>
+                    <path d="M110 164L110 55M110 100L82 77M110 121L147 86" stroke="#D4DDC8" stroke-width="2"/>
+                    <ellipse cx="91" cy="99" rx="8" ry="14" fill="#F4EFE6"/>
+                    <ellipse cx="132" cy="113" rx="8" ry="14" fill="#F4EFE6"/>
+                    <path d="M77 169H143L135 211H85L77 169Z" fill="#C86D51" stroke="#1E221D" stroke-width="2"/>
+                </svg>
+            </div>
+            <div class="plant-details">
+                <div class="plant-meta"><span>04 / MODERATE</span><span>INDIRECT LIGHT</span></div>
+                <h3>Monstera Deliciosa</h3>
+                <p class="latin-name">Monstera deliciosa</p>
+                <p>Beautiful split leaves for a bold indoor statement.</p>
+                <div class="plant-buy">
+                    <span class="price">₹599</span>
+                    <button class="add-to-cart"
+                        data-id="monstera"
+                        data-name="Monstera Deliciosa"
+                        data-price="599">Add to Cart +</button>
+                </div>
+            </div>
+        </article>
+
+
+        <article class="plant-item">
+            <div class="plant-image plant-lily">
+                <span class="plant-number">SPECIMEN 005</span>
+                <svg viewBox="0 0 220 220" aria-hidden="true">
+                    <path d="M110 166V76M110 140L69 105M110 151L152 112" stroke="#2D4A36" stroke-width="4"/>
+                    <path d="M110 85C82 59 92 33 110 21C130 41 135 62 110 85Z" fill="#F4EFE6" stroke="#1E221D" stroke-width="2"/>
+                    <path d="M110 85C82 75 63 48 72 34C95 35 109 56 110 85Z" fill="#EAE2D3" stroke="#1E221D" stroke-width="2"/>
+                    <path d="M110 85C132 59 151 46 162 57C153 81 133 91 110 85Z" fill="#F4EFE6" stroke="#1E221D" stroke-width="2"/>
+                    <circle cx="111" cy="72" r="7" fill="#D6A64D"/>
+                    <path d="M69 170H151L140 211H80L69 170Z" fill="#C86D51" stroke="#1E221D" stroke-width="2"/>
+                </svg>
+            </div>
+            <div class="plant-details">
+                <div class="plant-meta"><span>05 / MODERATE</span><span>INDIRECT LIGHT</span></div>
+                <h3>Peace Lily</h3>
+                <p class="latin-name">Spathiphyllum wallisii</p>
+                <p>Elegant white blooms and lush green foliage.</p>
+                <div class="plant-buy">
+                    <span class="price">₹349</span>
+                    <button class="add-to-cart"
+                        data-id="peace-lily"
+                        data-name="Peace Lily"
+                        data-price="349">Add to Cart +</button>
+                </div>
+            </div>
+        </article>
+
+
+        <article class="plant-item">
+            <div class="plant-image plant-palm">
+                <span class="plant-number">SPECIMEN 006</span>
+                <svg viewBox="0 0 220 220" aria-hidden="true">
+                    <path d="M110 170V70" stroke="#805F3F" stroke-width="5"/>
+                    <path d="M110 76C77 32 38 44 35 59C67 56 91 68 110 76Z" fill="#55734E" stroke="#1E221D" stroke-width="2"/>
+                    <path d="M110 76C108 30 138 15 151 23C148 48 128 65 110 76Z" fill="#78926B" stroke="#1E221D" stroke-width="2"/>
+                    <path d="M110 76C145 43 178 56 183 72C151 69 128 75 110 76Z" fill="#2D4A36" stroke="#1E221D" stroke-width="2"/>
+                    <path d="M110 76C80 79 63 104 68 117C89 104 102 89 110 76Z" fill="#78926B" stroke="#1E221D" stroke-width="2"/>
+                    <path d="M110 76C136 91 158 112 153 127C130 108 119 90 110 76Z" fill="#55734E" stroke="#1E221D" stroke-width="2"/>
+                    <path d="M75 170H145L136 211H84L75 170Z" fill="#C86D51" stroke="#1E221D" stroke-width="2"/>
+                </svg>
+            </div>
+            <div class="plant-details">
+                <div class="plant-meta"><span>06 / MODERATE</span><span>BRIGHT LIGHT</span></div>
+                <h3>Areca Palm</h3>
+                <p class="latin-name">Dypsis lutescens</p>
+                <p>A tropical touch with graceful, feathery fronds.</p>
+                <div class="plant-buy">
+                    <span class="price">₹449</span>
+                    <button class="add-to-cart"
+                        data-id="areca-palm"
+                        data-name="Areca Palm"
+                        data-price="449">Add to Cart +</button>
+                </div>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+
+<!-- ================= CUSTOM BUNDLE BUILDER ================= -->
+
+<section class="bundle-section" id="bundles">
+    <div class="container bundle-layout">
+
+        <div class="bundle-intro">
+            <span class="eyebrow">02 / BUILD YOUR OWN</span>
+            <h2>Your Own<br><em>Little Jungle.</em></h2>
+            <p>
+                Start with a plant, find its perfect home and
+                finish with an organic care essential.
+            </p>
+
+            <div class="bundle-note">
+                <span class="mono-label">THE STARTER COLLECTION</span>
+                <p>Thoughtful combinations. Less guesswork. More green.</p>
+            </div>
+        </div>
+
+        <div class="bundle-builder">
+
+            <div class="bundle-step">
+                <span class="step-number">01</span>
+                <div class="step-content">
+                    <label for="bundlePlant">Choose your plant</label>
+                    <select id="bundlePlant">
+                        <option value="snake-plant" data-price="299">Snake Plant — ₹299</option>
+                        <option value="money-plant" data-price="199">Money Plant — ₹199</option>
+                        <option value="aloe-vera" data-price="249">Aloe Vera — ₹249</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="bundle-step">
+                <span class="step-number">02</span>
+                <div class="step-content">
+                    <label for="bundlePot">Choose a pot</label>
+                    <select id="bundlePot">
+                        <option value="Terracotta Clay" data-price="150">Terracotta Clay — ₹150</option>
+                        <option value="Matte Ceramic" data-price="250">Matte Ceramic — ₹250</option>
+                        <option value="Nursery Grow Pot" data-price="0">Nursery Grow Pot — FREE</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="bundle-step">
+                <span class="step-number">03</span>
+                <div class="step-content">
+                    <label for="bundleAddon">Choose an add-on</label>
+                    <select id="bundleAddon">
+                        <option value="Peat-Free Compost Mix" data-price="99">Peat-Free Compost Mix — ₹99</option>
+                        <option value="Brass Mister" data-price="199">Brass Mister — ₹199</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="bundle-total">
+                <div>
+                    <span class="mono-label">BUNDLE TOTAL</span>
+                    <h3 id="bundleFinalPrice">₹0</h3>
+                    <p id="bundleOriginalPrice">Before discount: ₹0</p>
+                </div>
+                <span class="discount-stamp">15% OFF</span>
+            </div>
+
+            <button class="btn btn-primary bundle-add" id="addBundle">
+                Add Custom Bundle to Cart ↗
+            </button>
+
+            <p class="bundle-disclaimer">* 15% discount applied automatically.</p>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- ================= CARE GUIDE & GREEN TIPS ================= -->
+
+<section class="section container" id="care">
+
+    <div class="section-heading">
+        <div>
+            <span class="eyebrow">03 / THE FIELD GUIDE</span>
+            <h2>A Little <em>Plant Wisdom.</em></h2>
+        </div>
+        <p>
+            Good plants deserve good care. Here's your
+            quick reference for keeping them happy.
+        </p>
+    </div>
+
+    <div class="care-layout">
+
+        <div class="care-pillars">
+
+            <article class="care-item">
+                <span class="care-icon">
+                    <svg viewBox="0 0 40 40" fill="none">
+                        <circle cx="20" cy="20" r="7" stroke="currentColor" stroke-width="2"/>
+                        <path d="M20 3V8M20 32V37M3 20H8M32 20H37M8 8L12 12M28 28L32 32M32 8L28 12M12 28L8 32" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                </span>
+                <div>
+                    <span class="mono-label">01 / LIGHT</span>
+                    <h3>Find the right light.</h3>
+                    <p>Understand whether your plant prefers direct sun, bright indirect light or a shaded corner.</p>
+                </div>
+            </article>
+
+            <article class="care-item">
+                <span class="care-icon">
+                    <svg viewBox="0 0 40 40" fill="none">
+                        <path d="M20 4C20 4 8 19 8 26A12 12 0 0032 26C32 19 20 4 20 4Z" stroke="currentColor" stroke-width="2"/>
+                        <path d="M14 27C15 31 18 33 22 33" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                </span>
+                <div>
+                    <span class="mono-label">02 / WATER</span>
+                    <h3>Water with intention.</h3>
+                    <p>Check the soil before watering. Most houseplants dislike sitting in waterlogged soil.</p>
+                </div>
+            </article>
+
+            <article class="care-item">
+                <span class="care-icon">
+                    <svg viewBox="0 0 40 40" fill="none">
+                        <path d="M8 13H32M11 13V32H29V13M14 8H26M17 4H23" stroke="currentColor" stroke-width="2"/>
+                        <path d="M16 19V27M24 19V27" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                </span>
+                <div>
+                    <span class="mono-label">03 / SOIL</span>
+                    <h3>Give roots room.</h3>
+                    <p>Choose a well-draining growing mix suited to the needs of each plant.</p>
+                </div>
+            </article>
+
+            <article class="care-item">
+                <span class="care-icon">
+                    <svg viewBox="0 0 40 40" fill="none">
+                        <path d="M8 32L27 13M20 8L32 20M8 32L5 35M27 13L32 8" stroke="currentColor" stroke-width="2"/>
+                        <path d="M12 19C5 11 12 5 20 8C23 14 18 19 12 19Z" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                </span>
+                <div>
+                    <span class="mono-label">04 / PRUNING</span>
+                    <h3>Trim to thrive.</h3>
+                    <p>Remove damaged leaves and trim overgrown stems to encourage healthy growth.</p>
+                </div>
+            </article>
+
+        </div>
+
+
+        <aside class="green-tips">
+
+            <span class="eyebrow">FIELD NOTES / 04 QUICK TIPS</span>
+            <h3>Small habits.<br><em>Healthier plants.</em></h3>
+
+            <div class="tip-item">
+                <span>01</span>
+                <p>Rotate your pots occasionally for even growth.</p>
+            </div>
+
+            <div class="tip-item">
+                <span>02</span>
+                <p>Clean dusty leaves gently with a damp cloth.</p>
+            </div>
+
+            <div class="tip-item">
+                <span>03</span>
+                <p>Always use pots with proper drainage holes.</p>
+            </div>
+
+            <div class="tip-item">
+                <span>04</span>
+                <p>Keep an eye out for pests and unusual leaf changes.</p>
+            </div>
+
+            <span class="tip-footer">GREENNEST FIELD GUIDE · VOL. 01</span>
+
+        </aside>
+
+    </div>
+</section>
+
+
+<!-- ================= PLANT RECOMMENDER ================= -->
+
+<section class="recommender-section" id="recommender">
+    <div class="container recommender-layout">
+
+        <div class="recommender-intro">
+            <span class="eyebrow">05 / FIND YOUR MATCH</span>
+            <h2>Not sure where<br>to <em>start?</em></h2>
+            <p>
+                Answer two simple questions and we'll find a
+                plant that fits your space and routine.
+            </p>
+        </div>
+
+        <div class="recommender-box">
+
+            <div class="question-group">
+                <label for="lightLevel">01. How much light does your space get?</label>
+                <select id="lightLevel">
+                    <option value="low">Low / Shaded light</option>
+                    <option value="indirect" selected>Bright indirect light</option>
+                    <option value="direct">Direct sunlight</option>
+                </select>
+            </div>
+
+            <div class="question-group">
+                <label for="wateringFrequency">02. How often can you water?</label>
+                <select id="wateringFrequency">
+                    <option value="rarely">Once a week or less</option>
+                    <option value="moderate" selected>Every few days</option>
+                    <option value="often">Almost every day</option>
+                </select>
+            </div>
+
+            <button class="btn btn-primary" id="recommendPlant">
+                Find My Plant ↗
+            </button>
+
+            <div class="recommendation-result" id="recommendationResult" aria-live="polite">
+                <span class="mono-label">YOUR PLANT MATCH</span>
+                <h3 id="recommendedName">Your green companion awaits.</h3>
+                <p id="recommendedDescription">Answer the questions above to discover your match.</p>
+                <button class="btn btn-outline" id="addRecommended" disabled>
+                    Add Recommended Plant to Cart +
+                </button>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- ================= WORKSHOPS ================= -->
+
+<section class="section container" id="workshops">
+
+    <div class="section-heading">
+        <div>
+            <span class="eyebrow">06 / LEARN & GROW</span>
+            <h2>Gather, Learn <em>& Grow.</em></h2>
+        </div>
+        <p>
+            Get your hands dirty, learn something new and
+            meet fellow plant enthusiasts.
+        </p>
+    </div>
+
+    <div class="workshop-grid">
+
+        <article class="workshop-item">
+            <span class="workshop-number">WORKSHOP 01</span>
+            <div class="workshop-date">
+                <span>01</span>
+                <span>SEASONAL</span>
+            </div>
+            <h3>The Art of Potting</h3>
+            <p>Learn the basics of repotting, drainage and selecting the right container.</p>
+            <div class="workshop-info">
+                <span>BEGINNER FRIENDLY</span>
+                <span>₹299</span>
+            </div>
+            <button class="btn btn-outline workshop-book"
+                data-id="workshop-potting"
+                data-name="The Art of Potting"
+                data-price="299">
+                Add to Cart +
+            </button>
+        </article>
+
+        <article class="workshop-item">
+            <span class="workshop-number">WORKSHOP 02</span>
+            <div class="workshop-date">
+                <span>02</span>
+                <span>SEASONAL</span>
+            </div>
+            <h3>Soil & Sustainability</h3>
+            <p>Discover composting, organic soil mixes and healthier growing practices.</p>
+            <div class="workshop-info">
+                <span>ALL LEVELS</span>
+                <span>₹399</span>
+            </div>
+            <button class="btn btn-outline workshop-book"
+                data-id="workshop-soil"
+                data-name="Soil & Sustainability"
+                data-price="399">
+                Add to Cart +
+            </button>
+        </article>
+
+        <article class="workshop-item">
+            <span class="workshop-number">WORKSHOP 03</span>
+            <div class="workshop-date">
+                <span>03</span>
+                <span>SEASONAL</span>
+            </div>
+            <h3>Plant Care Essentials</h3>
+            <p>Understand watering, lighting, pruning and common plant problems.</p>
+            <div class="workshop-info">
+                <span>BEGINNER FRIENDLY</span>
+                <span>₹249</span>
+            </div>
+            <button class="btn btn-outline workshop-book"
+                data-id="workshop-care"
+                data-name="Plant Care Essentials"
+                data-price="249">
+                Add to Cart +
+            </button>
+        </article>
+
+    </div>
+
+    <div class="calendar-container">
+        <div class="calendar-heading">
+            <div>
+                <span class="eyebrow">THE NURSERY DIARY</span>
+                <h3>Workshop Calendar</h3>
+            </div>
+            <div class="calendar-controls">
+                <button id="prevMonth" aria-label="Previous month">←</button>
+                <span id="calendarMonth"></span>
+                <button id="nextMonth" aria-label="Next month">→</button>
+            </div>
+        </div>
+
+        <div class="calendar-grid" id="calendarGrid">
+            <!-- Calendar generated by script.js -->
+        </div>
+
+        <p class="calendar-note" id="calendarNote">
+            Select a date to explore scheduled workshop activities.
+        </p>
+    </div>
+
+</section>
+
+
+<!-- ================= ORDER TRACKING ================= -->
+
+<section class="tracking-section" id="tracking">
+    <div class="container tracking-layout">
+
+        <div>
+            <span class="eyebrow">07 / YOUR ORDER JOURNEY</span>
+            <h2>From Our Greenhouse<br><em>To Your Home.</em></h2>
+            <p>
+                Your order has a journey of its own.
+                Enter your order number to follow its progress.
+            </p>
+        </div>
+
+        <div class="tracking-box">
+
+            <label for="trackingNumber">YOUR ORDER NUMBER</label>
+
+            <div class="tracking-input">
+                <input type="text" id="trackingNumber"
+                    placeholder="e.g. GN-2026-8492">
+                <button id="trackOrder" class="btn btn-primary">Track ↗</button>
+            </div>
+
+            <div id="trackingResult" class="tracking-result" aria-live="polite">
+                <p class="tracking-placeholder">
+                    Your order details will appear here.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- ================= PLANT DOCTOR ================= -->
+
+<section class="section container plant-doctor-section" id="plant-doctor">
+
+    <div class="doctor-layout">
+
+        <div class="doctor-intro">
+            <span class="eyebrow">08 / WE'RE HERE TO HELP</span>
+            <h2>A Little Help<br>For Your <em>Green Friend.</em></h2>
+            <p>
+                Yellow leaves? Wilting stems? Have feedback?
+                Tell us what's happening and our team will help.
+            </p>
+
+            <button class="btn btn-primary" id="openDoctor">
+                Need Help or Have Feedback? ↗
+            </button>
+        </div>
+
+        <div class="doctor-illustration">
+            <svg viewBox="0 0 250 250" fill="none" aria-hidden="true">
+                <path d="M125 190V72" stroke="#2D4A36" stroke-width="4"/>
+                <path d="M125 132C79 132 63 93 76 65C111 74 131 102 125 132Z" fill="#55734E" stroke="#1E221D" stroke-width="2"/>
+                <path d="M125 103C119 61 150 33 178 38C179 76 154 101 125 103Z" fill="#78926B" stroke="#1E221D" stroke-width="2"/>
+                <path d="M125 155C81 143 61 157 58 177C90 193 112 177 125 155Z" fill="#66855B" stroke="#1E221D" stroke-width="2"/>
+                <path d="M85 191H165L154 235H96L85 191Z" fill="#C86D51" stroke="#1E221D" stroke-width="2"/>
+            </svg>
+            <span class="doctor-caption">EVERY LEAF DESERVES A SECOND CHANCE.</span>
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="site-footer">
+    <div class="container">
+
+        <div class="footer-main">
+            <div>
+                <a href="#home" class="logo footer-logo">
+                    <span>GreenNest<span class="logo-period">.</span></span>
+                </a>
+                <p>Grow thoughtfully. Live naturally.</p>
+            </div>
+
+            <div class="footer-links">
+                <div>
+                    <span class="mono-label">EXPLORE</span>
+                    <a href="#plants">Our Plants</a>
+                    <a href="#bundles">Build a Bundle</a>
+                    <a href="#workshops">Workshops</a>
+                </div>
+
+                <div>
+                    <span class="mono-label">RESOURCES</span>
+                    <a href="#care">Plant Care</a>
+                    <a href="#recommender">Plant Recommender</a>
+                    <a href="#tracking">Track an Order</a>
+                </div>
+
+                <div>
+                    <span class="mono-label">SUPPORT</span>
+                    <a href="#plant-doctor">Plant Doctor</a>
+                    <a href="/admin">Administration</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 GREENNEST ORGANIC NURSERY</span>
+            <span>MADE WITH CARE & A LITTLE SOIL.</span>
+        </div>
+
+    </div>
+</footer>
+
+
+<!-- ================= CART DRAWER ================= -->
+
+<div class="overlay" id="cartOverlay"></div>
+
+<aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+
+    <div class="drawer-header">
+        <div>
+            <span class="eyebrow">YOUR COLLECTION</span>
+            <h2>Your Cart <span id="drawerCartCount">(0)</span></h2>
+        </div>
+        <button class="close-button" id="closeCart" aria-label="Close cart">×</button>
+    </div>
+
+    <div class="cart-items" id="cartItems">
+        <p class="empty-cart">Your cart is waiting for something green.</p>
+    </div>
+
+    <div class="cart-footer">
+        <div class="cart-subtotal">
+            <span>Subtotal</span>
+            <strong id="cartSubtotal">₹0</strong>
+        </div>
+        <p>100% prototype discount applied at checkout.</p>
+        <button class="btn btn-primary checkout-button" id="checkoutButton" disabled>
+            Proceed to Checkout ↗
+        </button>
+        <button class="continue-shopping" id="continueShopping">Continue Shopping</button>
+    </div>
+
+</aside>
+
+
+<!-- ================= CHECKOUT MODAL ================= -->
+
+<div class="modal-overlay" id="checkoutModal" aria-hidden="true">
+
+    <div class="modal-box checkout-modal">
+
+        <button class="close-button modal-close" data-close="checkoutModal" aria-label="Close">×</button>
+
+        <span class="eyebrow">PROTOTYPE CHECKOUT</span>
+        <h2>Almost <em>There.</em></h2>
+
+        <div id="checkoutSummary" class="checkout-summary">
+            <!-- Filled by script.js -->
+        </div>
+
+        <div class="checkout-calculation">
+            <div><span>Subtotal</span><strong id="checkoutSubtotal">₹0</strong></div>
+            <div class="prototype-discount">
+                <span>100% PROTOTYPE DEMO DISCOUNT</span>
+                <strong id="checkoutDiscount">-₹0</strong>
+            </div>
+            <div class="checkout-final">
+                <span>Final Payable Total</span>
+                <strong>₹0</strong>
+            </div>
+        </div>
+
+        <p class="checkout-notice">
+            This is a demonstration checkout. No actual payment will be collected.
+        </p>
+
+        <button class="btn btn-primary full-button" id="placeOrder">
+            Place Prototype Order ↗
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ================= ORDER SUCCESS MODAL ================= -->
+
+<div class="modal-overlay" id="successModal" aria-hidden="true">
+
+    <div class="modal-box success-modal">
+
+        <div class="success-symbol">✓</div>
+
+        <span class="eyebrow">ORDER CONFIRMED</span>
+        <h2>It's Growing <em>Already.</em></h2>
+
+        <p>Your prototype order has been successfully placed.</p>
+
+        <div class="generated-order">
+            <span class="mono-label">YOUR ORDER NUMBER</span>
+            <strong id="generatedOrderNumber">GN-2026-0000</strong>
+            <button id="copyOrderNumber" class="copy-button">Copy Order Number ↗</button>
+        </div>
+
+        <p class="success-note">
+            Keep this number safe. You can use it to track your order or contact our Plant Doctor.
+        </p>
+
+        <a href="#tracking" class="btn btn-primary full-button" id="goToTracking">
+            Track My Order ↗
+        </a>
+
+    </div>
+
+</div>
+
+
+<!-- ================= PLANT DOCTOR MODAL ================= -->
+
+<div class="modal-overlay" id="doctorModal" aria-hidden="true">
+
+    <div class="modal-box doctor-modal">
+
+        <button class="close-button modal-close" data-close="doctorModal" aria-label="Close">×</button>
+
+        <span class="eyebrow">GREENNEST CUSTOMER SUPPORT</span>
+        <h2>Plant Doctor <em>& Feedback.</em></h2>
+
+        <p>Tell us about your plant or share your experience with us.</p>
+
+        <form id="doctorForm" enctype="multipart/form-data">
+
+            <div class="form-group">
+                <label for="doctorOrder">Order Number <span>(Optional)</span></label>
+                <input type="text" id="doctorOrder" name="order_number"
+                    placeholder="GN-2026-8492">
+            </div>
+
+            <div class="form-group">
+                <label for="issueType">What can we help you with?</label>
+                <select id="issueType" name="issue_type" required>
+                    <option value="">Select an issue</option>
+                    <option value="Yellowing/Wilting Leaves">Yellowing / Wilting Leaves</option>
+                    <option value="Delivery Feedback">Delivery Feedback</option>
+                    <option value="General Question">General Question</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="plantImage">Attach a Plant Photo <span>(Optional)</span></label>
+
+                <label class="upload-area" for="plantImage">
+                    <span class="upload-icon">↑</span>
+                    <strong>Choose an image</strong>
+                    <span>PNG, JPG or JPEG · Maximum 5 MB</span>
+                </label>
+
+                <input type="file" id="plantImage" name="image"
+                    accept="image/png,image/jpeg,image/jpg"
+                    class="file-input">
+
+                <div class="image-preview-container" id="imagePreviewContainer" hidden>
+                    <img id="imagePreview" src="" alt="Plant image preview">
+                    <button type="button" id="removeImage">Remove Image ×</button>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="doctorNotes">Additional Notes</label>
+                <textarea id="doctorNotes" name="notes" rows="4"
+                    placeholder="Tell us what's happening..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary full-button" id="submitDoctor">
+                Submit Form ↗
+            </button>
+
+            <p id="doctorMessage" class="form-message" role="status" aria-live="polite"></p>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+<!-- ================= JAVASCRIPT ================= -->
+
+<script src="static/js/script.js" defer></script>
+
+</body>
+</html>
